@@ -1,0 +1,2 @@
+1. Pairing accessory return error code 52 (ENETRESET)
+This error is currently return (as of iOS 8.1) when the accessory fail to transfer from "Pair Setup" to "Pair Verify", and the error will exist until the HomeKit data is reset. 
